@@ -4,7 +4,7 @@ return [
 
     'notice' => [
         'missing_key' => 'No read key. Create one in the settings of the project in Quiet Guard, then put it in MONITOR_READ_KEY.',
-        'refused' => 'Quiet Guard refused the read key. Check that it still exists and that it is a read key, not the one that sends errors.',
+        'refused' => 'Quiet Guard refused the read key. Check that it still exists, that it is a read key and not the one that sends errors, and that your Quiet Guard plan is a paid one.',
         'unavailable' => 'Quiet Guard does not answer right now. The next try is in a minute at the earliest.',
         'address' => 'Quiet Guard was not found at this address. Check MONITOR_URL: it starts with https:// and leads to the server, or is left empty for quietguard.dev.',
         'later' => 'Not read yet: Quiet Guard is slow, or already being asked. Reload the page in a moment.',

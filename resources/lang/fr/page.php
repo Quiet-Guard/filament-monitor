@@ -4,7 +4,7 @@ return [
 
     'notice' => [
         'missing_key' => 'Aucune clé de lecture. Créez-en une dans les réglages du projet, sur Quiet Guard, puis placez-la dans MONITOR_READ_KEY.',
-        'refused' => 'Quiet Guard a refusé la clé de lecture. Vérifiez qu’elle existe encore et que c’est bien une clé de lecture, pas celle qui envoie les erreurs.',
+        'refused' => 'Quiet Guard a refusé la clé de lecture. Vérifiez qu’elle existe encore et que c’est bien une clé de lecture, pas celle qui envoie les erreurs, et que votre forfait Quiet Guard est payant.',
         'unavailable' => 'Quiet Guard ne répond pas pour le moment. Prochain essai dans une minute au plus tôt.',
         'address' => 'Quiet Guard est introuvable à cette adresse. Vérifiez MONITOR_URL : elle commence par https:// et mène au serveur, ou reste vide pour quietguard.dev.',
         'later' => 'Pas encore lu : Quiet Guard est lent, ou déjà interrogé. Rechargez la page dans un instant.',

@@ -7,7 +7,7 @@ One page in your own Filament panel with what [Quiet Guard](https://quietguard.d
 - PHP 8.2+
 - Laravel 11, 12 or 13
 - Filament 4 or 5
-- a project in Quiet Guard, whatever sends its errors
+- a project in Quiet Guard on a paid plan, whatever sends its errors
 
 It needs neither the Quiet Guard SDK nor a table, a migration or a stylesheet.
 
@@ -44,7 +44,7 @@ Your panel does not wait for it. The page opens first and its content is loaded 
 
 An answer is kept for five minutes in the default cache store of your application, and one visitor at a time asks for a given list: the others read the last answer, or wait a second or two for the first one. The store has to keep what it is given from one request to the next, which `array` and `null` do not: with them every visit calls again, and some lists may never load. Quiet Guard accepts sixty calls a minute per project.
 
-When you revoke the key in Quiet Guard, the page notices at its next call, within a few minutes, and erases what it had read with it.
+When you revoke the key in Quiet Guard, or leave the paid plans, the page notices at its next call, within a few minutes, and erases what it had read with it.
 
 One limit: a name server that does not answer can hold the loading of the content longer than five seconds, because PHP waits for it.
 
