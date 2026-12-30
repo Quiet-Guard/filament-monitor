@@ -29,7 +29,7 @@ return [
             'not_monitored' => 'Sin vigilancia',
         ],
         'issues' => [
-            'label' => 'Anomalías abiertas',
+            'label' => 'Incidencias abiertas',
             'none' => 'Nada que tratar',
             'some' => 'Por tratar',
         ],
@@ -60,12 +60,12 @@ return [
     ],
 
     'issues' => [
-        'heading' => 'Anomalías abiertas',
-        'class' => 'Anomalía',
+        'heading' => 'Incidencias abiertas',
+        'class' => 'Incidencia',
         'times_seen' => 'Ocurrencias',
         'first_seen_at' => 'Primera vez',
         'last_seen_at' => 'Última vez',
-        'none' => 'Ninguna anomalía abierta',
+        'none' => 'Ninguna incidencia abierta',
     ],
 
     'vulnerabilities' => [
